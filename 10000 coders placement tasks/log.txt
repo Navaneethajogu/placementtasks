@@ -1,0 +1,3 @@
+INFO: Started
+ERROR: Login Failed
+WARNING: Low Memory
